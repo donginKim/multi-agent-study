@@ -1,0 +1,71 @@
+{
+  "active_provider": "openai",
+  "providers": {
+    "anthropic": {
+      "api_key": "",
+      "model": "claude-opus-4-6"
+    },
+    "openai": {
+      "api_key": "",
+      "model": "gpt-4o"
+    },
+    "google": {
+      "api_key": "",
+      "model": "gemini-1.5-pro"
+    }
+  },
+  "agents": [
+    {
+      "id": "product_manager",
+      "name": "기획자",
+      "icon": "🗂",
+      "role_class": "ProductManager",
+      "enabled": true,
+      "deletable": false,
+      "description": "아이디어를 분석하고 PRD를 작성합니다."
+    },
+    {
+      "id": "architect",
+      "name": "아키텍트",
+      "icon": "🏗",
+      "role_class": "Architect",
+      "enabled": true,
+      "deletable": false,
+      "description": "시스템 구조와 API를 설계합니다."
+    },
+    {
+      "id": "engineer",
+      "name": "개발자",
+      "icon": "💻",
+      "role_class": "Engineer",
+      "enabled": true,
+      "deletable": false,
+      "description": "설계서를 바탕으로 코드를 구현합니다."
+    },
+    {
+      "id": "qa_engineer",
+      "name": "검토자",
+      "icon": "🔍",
+      "role_class": "QaEngineer",
+      "enabled": true,
+      "deletable": false,
+      "description": "코드를 리뷰하고 테스트를 작성합니다."
+    },
+    {
+      "id": "project_manager",
+      "name": "프로젝트 매니저",
+      "icon": "📋",
+      "role_class": "ProjectManager",
+      "enabled": false,
+      "deletable": false,
+      "description": "태스크를 분배하고 일정을 관리합니다."
+    }
+  ],
+  "run": {
+    "max_cost": 10.0,
+    "n_rounds": 5
+  },
+  "stats": {
+    "projects": 0
+  }
+}
